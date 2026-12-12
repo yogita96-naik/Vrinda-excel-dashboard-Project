@@ -53,5 +53,6 @@ The analysis identifies women as the leading customer segment, Amazon as the top
 **Project Outcome:** Developed an interactive Excel dashboard that transforms retail sales data into meaningful business insights to support data-driven decision-making.
 
 7.Snapshot
+https://github.com/yogita96-naik/Vrinda-excel-dashboard-Project/blob/main/VRINDA%20SALES%20%20SNAPSHOT.PNG
 
 **Author:** Yogita Naik
